@@ -1,5 +1,7 @@
 # Publish worker
 
+> Being replaced by `publish-service/`, the same thing as a service on lamassu-web. This worker stays deployed until the app sends packages there (`PUBLISH_FORMAT` in the app's `src/config.js`).
+
 A Cloudflare Worker (free tier) that turns a package submitted by the app's **Share…** dialog into a pull request on the catalogue repository. No user accounts: every submission is a pull request that a maintainer reviews, and CI validates it like any other.
 
 ## Flow

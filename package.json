@@ -6,7 +6,8 @@
   "scripts": {
     "check": "node scripts/build.mjs --check && nabucad test shapes/",
     "build": "node scripts/build.mjs",
-    "test": "nabucad test shapes/"
+    "test": "nabucad test shapes/",
+    "publish:test": "node publish-service/test/smoke.mjs"
   },
   "dependencies": {
     "nabucad": "https://github.com/belteshazzar/NabuCAD/releases/download/v0.5.0/nabucad-0.5.0.tgz"

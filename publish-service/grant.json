@@ -1,0 +1,4 @@
+{
+  "egress": { "allow": ["api.github.com", "challenges.cloudflare.com"] },
+  "limits": { "fuel": 100000000, "deadline_ms": 30000, "max_request_body": 6291456 }
+}
