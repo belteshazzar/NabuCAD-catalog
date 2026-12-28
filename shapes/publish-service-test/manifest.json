@@ -1,0 +1,16 @@
+{
+  "name": "publish-service-test",
+  "version": "0.0.1",
+  "title": "Publish service test block",
+  "description": "A block with a hole, sent to test the publish service on lamassu-web. Not for merging.",
+  "author": "NabuCAD",
+  "license": "CC0-1.0",
+  "tags": [
+    "test"
+  ],
+  "module": "block.js",
+  "exports": [
+    "testBlock"
+  ],
+  "apiVersion": 1
+}
